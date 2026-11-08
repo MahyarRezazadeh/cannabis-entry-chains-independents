@@ -1,0 +1,34 @@
+# Data are never committed: see the README for sources and access
+data/raw/
+raw/
+*.dta
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# R and Stata
+.Rhistory
+.RData
+.Rproj.user/
+*.smcl
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Credentials and system files
+.env
+.DS_Store
+Thumbs.db

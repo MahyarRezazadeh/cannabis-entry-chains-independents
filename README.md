@@ -6,6 +6,11 @@ Mahyar Rezazadeh, Simon Fraser University. Submitted to *Review of Industrial Or
 This package reproduces every table, figure, model estimate, and counterfactual in the paper and in Online Resource 1,
 except a small set of exhibits that are reproduced from saved outputs (listed below).
 
+> **What this public repository contains.** This GitHub copy holds the code, environment files, documentation and
+> saved text results. The input data folders described below (`data/raw/`, `data/intermediate/build/`) and the
+> generated figures are not included, so `run_all` will not complete from a fresh clone. Download the inputs from
+> the sources listed in `DATA_AVAILABILITY.md` and place them in the folders shown under Structure.
+
 ## Quick start
 
 ```
